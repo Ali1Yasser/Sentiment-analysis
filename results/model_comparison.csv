@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score
+Simple RNN,0.7692,0.7698,0.7692,0.7694
+BiLSTM,0.8329,0.8363,0.8329,0.8302
+DistilBERT,0.9166,0.9171,0.9166,0.9161
